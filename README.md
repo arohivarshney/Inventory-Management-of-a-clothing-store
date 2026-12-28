@@ -73,18 +73,38 @@ Inventory-Management-of-a-clothing-store/
 └── README.md
 ```
 
-## How to Run
+## Installation and Setup
 
-1. Install Python and MySQL.
-2. Clone this repository.
-3. Import the provided SQL database.
-4. Configure your MySQL connection details in the Python application.
-5. Run the Python file.
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/arohivarshney/Inventory-Management-of-a-clothing-store.git
+cd Inventory-Management-of-a-clothing-store
+```
+
+### 2. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Set Up MySQL
+
+- Install and start MySQL Server.
+- Import the provided `export.sql` file into MySQL.
+- Configure your database connection credentials in the Python application.
+
+### 4. Run the Application
 
 ```bash
 python ArohiProjectSQL.py
 ```
 
+### Prerequisites
+
+- Python 3.x
+- MySQL Server
+- MySQL Connector for Python
 ## Learning Outcomes
 
 Through this project, I explored:
