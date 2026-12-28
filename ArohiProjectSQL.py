@@ -5,8 +5,8 @@ import mysql.connector
 # Entering SQL info
 host = 'localhost'
 user = 'root'
-password = 'Amit$1609'
-database = 'myclothingdatabase'
+password = 'something'
+database = 'something'
 continueloop = "Y"
 
 try:
