@@ -97,6 +97,36 @@ Through this project, I explored:
 - Implementation of a basic shopping cart and checkout workflow
 
 ---
+## System Architecture
+
+The project follows a simple Python-MySQL architecture.
+
+1. **User Interface:** Users interact with the application through the Python program.
+2. **Application Logic:** Python handles product searches, filtering, sorting, cart operations, and checkout.
+3. **Database Layer:** MySQL stores product information and inventory quantities.
+4. **Data Retrieval:** SQL queries retrieve and update information in the database.
+5. **Inventory Updates:** Stock quantities are updated as part of the checkout process.
+
+### Application Flow
+
+```text
+       User
+        |
+        v
+  Python Application
+        |
+        v
+  Product Operations
+        |
+        v
+   MySQL Database
+        |
+        v
+  Inventory Updates
+        |
+        v
+     Checkout
+```
 ## Project Flow Diagram
 
 ![Project Flow Diagram](Project%20flow%20diagram.png)
