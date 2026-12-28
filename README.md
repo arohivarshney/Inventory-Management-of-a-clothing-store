@@ -1,2 +1,97 @@
-# Inventory-Management-of-a-clothing-store
-MySQL-based system with a product table storing ID, name, size, color, price, brand, and availability. Users can sort/filter items, add/remove/update cart contents via a secondary table, and sync in real time. At checkout, stock is verified, purchases processed, and inventory updated for accurate tracking
+# Clothing Store Inventory Management System
+
+### Python + MySQL | Database Management System Project
+
+A database-driven inventory management system designed to manage a clothing store's products, shopping cart, stock availability, and checkout operations.
+
+The project uses **Python** for application logic and **MySQL** for database management, allowing product information and inventory records to be managed efficiently.
+
+## Project Overview
+
+Managing clothing inventory manually can lead to stock errors, inefficient product tracking, and difficulties during checkout.
+
+This project provides a system where users can browse available clothing items, filter and sort products, manage their shopping cart, and complete purchases while maintaining accurate inventory records.
+
+## Features
+
+- **Product Management:** Store product details including ID, name, size, color, price, brand, and availability.
+- **Product Filtering:** Filter products based on available attributes.
+- **Product Sorting:** Organise products according to selected criteria.
+- **Shopping Cart:** Add, remove, and update items in the cart.
+- **Stock Verification:** Check product availability before processing purchases.
+- **Checkout System:** Process purchases and update inventory accordingly.
+- **Database Integration:** Maintain product and cart information using MySQL.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Application logic |
+| MySQL | Database management |
+| SQL | Database queries and operations |
+
+## Database Design
+
+The system uses MySQL to maintain structured product and cart information.
+
+**Product Table**
+- Product ID
+- Product Name
+- Size
+- Color
+- Price
+- Brand
+- Availability
+
+**Cart Table**
+- Maintains shopping cart entries
+- Supports adding, removing, and updating cart contents
+
+## Project Workflow
+
+1. Retrieve product information from the database.
+2. Display available clothing products.
+3. Allow users to filter and sort products.
+4. Add selected products to the shopping cart.
+5. Update or remove cart entries when required.
+6. Verify stock availability during checkout.
+7. Process purchases and update inventory.
+
+## Project Structure
+
+```text
+Inventory-Management-of-a-clothing-store/
+│
+├── ArohiProjectSQL.py
+├── export.sql
+├── Project flow diagram.png
+├── Arohi Varshney Inventory Management Reference Document.docx
+└── README.md
+```
+
+## How to Run
+
+1. Install Python and MySQL.
+2. Clone this repository.
+3. Import the provided SQL database.
+4. Configure your MySQL connection details in the Python application.
+5. Run the Python file.
+
+```bash
+python ArohiProjectSQL.py
+```
+
+## Learning Outcomes
+
+Through this project, I explored:
+
+- Relational database design
+- SQL queries and database operations
+- Python-MySQL connectivity
+- Inventory management logic
+- Data validation and stock handling
+- Implementation of a basic shopping cart and checkout workflow
+
+---
+
+**Developed by Arohi Varshney**
