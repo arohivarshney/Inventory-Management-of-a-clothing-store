@@ -32,16 +32,20 @@ This project provides a system where users can browse available clothing items, 
 
 ## Database Design
 
-The system uses MySQL to maintain structured product and cart information.
+The project uses a MySQL database with an `inventory` table to manage clothing products and shopping cart quantities.
 
-**Product Table**
-- Product ID
-- Product Name
-- Size
-- Color
-- Price
-- Brand
-- Availability
+| Column | Description |
+|---|---|
+| ProductCode | Product identifier |
+| SubProductCode | Product variant identifier |
+| ProductCategory | Clothing category |
+| Brand | Brand name |
+| Color | Product colour |
+| Size | Available clothing size |
+| Quantity | Available stock |
+| cart | Quantity added to cart |
+
+SQL queries are used to retrieve products, apply filters, sort inventory, manage cart quantities, and update stock during checkout.
 
 **Cart Table**
 - Maintains shopping cart entries
