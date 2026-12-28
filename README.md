@@ -93,5 +93,8 @@ Through this project, I explored:
 - Implementation of a basic shopping cart and checkout workflow
 
 ---
+## Project Flow Diagram
+
+![Project Flow Diagram](Project%20flow%20diagram.png)
 
 **Developed by Arohi Varshney**
